@@ -1,53 +1,167 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.0199605">
-  <test-suite type="TestSuite" id="1000" name="agentSandbox" fullname="agentSandbox" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.019961" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="25" result="Passed" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.0330611">
+  <test-suite type="TestSuite" id="1000" name="agentSandbox" fullname="agentSandbox" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.033061" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="EditMode" />
     </properties>
-    <test-suite type="Assembly" id="1008" name="EconSim.Tests.dll" fullname="/Users/nik/Documents/projects/unity/agentSandbox/Library/ScriptAssemblies/EconSim.Tests.dll" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.015193" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1028" name="EconSim.Tests.dll" fullname="/Users/nik/Documents/projects/unity/agentSandbox/Library/ScriptAssemblies/EconSim.Tests.dll" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.028832" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="56241" />
+        <property name="_PID" value="80583" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="EditMode" />
         <property name="EditorOnly" value="True" />
       </properties>
-      <test-suite type="TestSuite" id="1009" name="EconSim" fullname="EconSim" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.014893" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1029" name="EconSim" fullname="EconSim" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.028564" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1010" name="Tests" fullname="EconSim.Tests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.014668" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1030" name="Tests" fullname="EconSim.Tests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.028291" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestFixture" id="1001" name="DomainModelTests" fullname="EconSim.Tests.DomainModelTests" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.014214" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1001" name="DomainModelTests" fullname="EconSim.Tests.DomainModelTests" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.014181" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1002" name="CanCreateWorldWithOneHundredAgents" fullname="EconSim.Tests.DomainModelTests.CanCreateWorldWithOneHundredAgents" methodname="CanCreateWorldWithOneHundredAgents" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1256232210" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.005788" asserts="0">
+            <test-case id="1002" name="CanCreateWorldWithOneHundredAgents" fullname="EconSim.Tests.DomainModelTests.CanCreateWorldWithOneHundredAgents" methodname="CanCreateWorldWithOneHundredAgents" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="2110756105" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.005787" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1007" name="DomainModelCanBeCreatedWithoutUnityScene" fullname="EconSim.Tests.DomainModelTests.DomainModelCanBeCreatedWithoutUnityScene" methodname="DomainModelCanBeCreatedWithoutUnityScene" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1735193716" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000692" asserts="0">
+            <test-case id="1007" name="DomainModelCanBeCreatedWithoutUnityScene" fullname="EconSim.Tests.DomainModelTests.DomainModelCanBeCreatedWithoutUnityScene" methodname="DomainModelCanBeCreatedWithoutUnityScene" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1614326154" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000704" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1003" name="EachAgentHasHomeAndWorkplace" fullname="EconSim.Tests.DomainModelTests.EachAgentHasHomeAndWorkplace" methodname="EachAgentHasHomeAndWorkplace" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1179241934" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.001157" asserts="0">
+            <test-case id="1003" name="EachAgentHasHomeAndWorkplace" fullname="EconSim.Tests.DomainModelTests.EachAgentHasHomeAndWorkplace" methodname="EachAgentHasHomeAndWorkplace" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="402520780" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.001179" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1005" name="MarketContainsAllResourceRows" fullname="EconSim.Tests.DomainModelTests.MarketContainsAllResourceRows" methodname="MarketContainsAllResourceRows" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1274452898" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000439" asserts="0">
+            <test-case id="1005" name="MarketContainsAllResourceRows" fullname="EconSim.Tests.DomainModelTests.MarketContainsAllResourceRows" methodname="MarketContainsAllResourceRows" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="725883961" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000479" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1006" name="RepresentativeAgentsCountDoesNotExceedAgentsCount" fullname="EconSim.Tests.DomainModelTests.RepresentativeAgentsCountDoesNotExceedAgentsCount" methodname="RepresentativeAgentsCountDoesNotExceedAgentsCount" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1311050388" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000087" asserts="0">
+            <test-case id="1006" name="RepresentativeAgentsCountDoesNotExceedAgentsCount" fullname="EconSim.Tests.DomainModelTests.RepresentativeAgentsCountDoesNotExceedAgentsCount" methodname="RepresentativeAgentsCountDoesNotExceedAgentsCount" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1212500247" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000089" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1004" name="SettlementHasExactlyOneMarketBuilding" fullname="EconSim.Tests.DomainModelTests.SettlementHasExactlyOneMarketBuilding" methodname="SettlementHasExactlyOneMarketBuilding" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1962390749" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000234" asserts="0">
+            <test-case id="1004" name="SettlementHasExactlyOneMarketBuilding" fullname="EconSim.Tests.DomainModelTests.SettlementHasExactlyOneMarketBuilding" methodname="SettlementHasExactlyOneMarketBuilding" classname="EconSim.Tests.DomainModelTests" runstate="Runnable" seed="1566687257" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000218" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1008" name="OneDaySimulationTests" fullname="EconSim.Tests.OneDaySimulationTests" classname="EconSim.Tests.OneDaySimulationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.009711" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1010" name="OneDaySimulation_AdvancesToNextDayTickZero" fullname="EconSim.Tests.OneDaySimulationTests.OneDaySimulation_AdvancesToNextDayTickZero" methodname="OneDaySimulation_AdvancesToNextDayTickZero" classname="EconSim.Tests.OneDaySimulationTests" runstate="Runnable" seed="1819320689" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.003560" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="OneDaySimulation_ProducesFoodAndUpdatesMarketRows" fullname="EconSim.Tests.OneDaySimulationTests.OneDaySimulation_ProducesFoodAndUpdatesMarketRows" methodname="OneDaySimulation_ProducesFoodAndUpdatesMarketRows" classname="EconSim.Tests.OneDaySimulationTests" runstate="Runnable" seed="381417792" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.001833" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="OneDaySimulation_RecordsFoodDemandWhenAgentsHaveNoFood" fullname="EconSim.Tests.OneDaySimulationTests.OneDaySimulation_RecordsFoodDemandWhenAgentsHaveNoFood" methodname="OneDaySimulation_RecordsFoodDemandWhenAgentsHaveNoFood" classname="EconSim.Tests.OneDaySimulationTests" runstate="Runnable" seed="1330927006" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.001416" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="OneDaySimulation_RunsFullDayWithoutExceptions" fullname="EconSim.Tests.OneDaySimulationTests.OneDaySimulation_RunsFullDayWithoutExceptions" methodname="OneDaySimulation_RunsFullDayWithoutExceptions" classname="EconSim.Tests.OneDaySimulationTests" runstate="Runnable" seed="858407821" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.002186" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1013" name="SimulationSystemsTests" fullname="EconSim.Tests.SimulationSystemsTests" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.003726" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1018" name="AgentRoutineSystem_SetsAtHomeBeforeWork" fullname="EconSim.Tests.SimulationSystemsTests.AgentRoutineSystem_SetsAtHomeBeforeWork" methodname="AgentRoutineSystem_SetsAtHomeBeforeWork" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="109044957" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000407" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="AgentRoutineSystem_SetsIdleWhenWorkplaceIsInvalid" fullname="EconSim.Tests.SimulationSystemsTests.AgentRoutineSystem_SetsIdleWhenWorkplaceIsInvalid" methodname="AgentRoutineSystem_SetsIdleWhenWorkplaceIsInvalid" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1540681307" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000124" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="AgentRoutineSystem_SetsMarketStatesAfterWork" fullname="EconSim.Tests.SimulationSystemsTests.AgentRoutineSystem_SetsMarketStatesAfterWork" methodname="AgentRoutineSystem_SetsMarketStatesAfterWork" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1154364766" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000122" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="AgentRoutineSystem_SetsWorkingDuringWorkTicks" fullname="EconSim.Tests.SimulationSystemsTests.AgentRoutineSystem_SetsWorkingDuringWorkTicks" methodname="AgentRoutineSystem_SetsWorkingDuringWorkTicks" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="531884822" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000098" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="ConsumptionSystem_AddsFoodDemandWhenAgentHasNoFood" fullname="EconSim.Tests.SimulationSystemsTests.ConsumptionSystem_AddsFoodDemandWhenAgentHasNoFood" methodname="ConsumptionSystem_AddsFoodDemandWhenAgentHasNoFood" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="442621381" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000055" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="ConsumptionSystem_AgentConsumesFoodAtConsumptionTick" fullname="EconSim.Tests.SimulationSystemsTests.ConsumptionSystem_AgentConsumesFoodAtConsumptionTick" methodname="ConsumptionSystem_AgentConsumesFoodAtConsumptionTick" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1111984489" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000072" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="DayCycleSystem_ResetsMarketDailyCountersAtDayStart" fullname="EconSim.Tests.SimulationSystemsTests.DayCycleSystem_ResetsMarketDailyCountersAtDayStart" methodname="DayCycleSystem_ResetsMarketDailyCountersAtDayStart" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1469803090" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000111" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="MarketSystem_IncreasesFoodPriceWhenDemandExceedsSupply" fullname="EconSim.Tests.SimulationSystemsTests.MarketSystem_IncreasesFoodPriceWhenDemandExceedsSupply" methodname="MarketSystem_IncreasesFoodPriceWhenDemandExceedsSupply" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1459002918" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000307" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="MarketSystem_LeavesStockZeroWhenMarketBuildingIsMissing" fullname="EconSim.Tests.SimulationSystemsTests.MarketSystem_LeavesStockZeroWhenMarketBuildingIsMissing" methodname="MarketSystem_LeavesStockZeroWhenMarketBuildingIsMissing" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1526136299" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000102" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="MarketSystem_UpdatesRowsForFoodWoodMoney" fullname="EconSim.Tests.SimulationSystemsTests.MarketSystem_UpdatesRowsForFoodWoodMoney" methodname="MarketSystem_UpdatesRowsForFoodWoodMoney" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="109376095" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000251" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="ProductionSystem_FarmWorkersProduceFoodAtProductionTicks" fullname="EconSim.Tests.SimulationSystemsTests.ProductionSystem_FarmWorkersProduceFoodAtProductionTicks" methodname="ProductionSystem_FarmWorkersProduceFoodAtProductionTicks" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1548982011" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000143" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="SimulationClock_AdvancesTick" fullname="EconSim.Tests.SimulationSystemsTests.SimulationClock_AdvancesTick" methodname="SimulationClock_AdvancesTick" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="224978580" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000087" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="SimulationClock_RejectsInvalidTicksPerDay" fullname="EconSim.Tests.SimulationSystemsTests.SimulationClock_RejectsInvalidTicksPerDay" methodname="SimulationClock_RejectsInvalidTicksPerDay" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="1343950801" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000454" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="SimulationClock_StartsNextDayAfterLastTick" fullname="EconSim.Tests.SimulationSystemsTests.SimulationClock_StartsNextDayAfterLastTick" methodname="SimulationClock_StartsNextDayAfterLastTick" classname="EconSim.Tests.SimulationSystemsTests" runstate="Runnable" seed="379669687" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000088" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
@@ -57,24 +171,24 @@
         </test-suite>
       </test-suite>
     </test-suite>
-    <test-suite type="Assembly" id="1017" name="Unity.RenderPipelines.Universal.Config.Editor.Tests.dll" fullname="/Users/nik/Documents/projects/unity/agentSandbox/Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.001334" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1037" name="Unity.RenderPipelines.Universal.Config.Editor.Tests.dll" fullname="/Users/nik/Documents/projects/unity/agentSandbox/Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.001236" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="56241" />
+        <property name="_PID" value="80583" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="EditMode" />
         <property name="EditorOnly" value="True" />
       </properties>
-      <test-suite type="TestSuite" id="1018" name="UnityEngine" fullname="UnityEngine" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000979" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1038" name="UnityEngine" fullname="UnityEngine" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000945" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1019" name="Rendering" fullname="UnityEngine.Rendering" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000791" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1039" name="Rendering" fullname="UnityEngine.Rendering" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000751" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestSuite" id="1020" name="Universal" fullname="UnityEngine.Rendering.Universal" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000685" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestSuite" id="1040" name="Universal" fullname="UnityEngine.Rendering.Universal" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000650" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-suite type="TestSuite" id="1021" name="Test" fullname="UnityEngine.Rendering.Universal.Test" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000555" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestSuite" id="1041" name="Test" fullname="UnityEngine.Rendering.Universal.Test" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000511" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-suite type="TestFixture" id="1015" name="ConfigurationTest" fullname="UnityEngine.Rendering.Universal.Test.ConfigurationTest" classname="UnityEngine.Rendering.Universal.Test.ConfigurationTest" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000429" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <test-suite type="TestFixture" id="1035" name="ConfigurationTest" fullname="UnityEngine.Rendering.Universal.Test.ConfigurationTest" classname="UnityEngine.Rendering.Universal.Test.ConfigurationTest" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000383" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
                 <properties />
-                <test-case id="1016" name="ValidateConfiguration" fullname="UnityEngine.Rendering.Universal.Test.ConfigurationTest.ValidateConfiguration" methodname="ValidateConfiguration" classname="UnityEngine.Rendering.Universal.Test.ConfigurationTest" runstate="Runnable" seed="1102067427" result="Passed" start-time="2026-07-01 15:18:33Z" end-time="2026-07-01 15:18:33Z" duration="0.000137" asserts="0">
+                <test-case id="1036" name="ValidateConfiguration" fullname="UnityEngine.Rendering.Universal.Test.ConfigurationTest.ValidateConfiguration" methodname="ValidateConfiguration" classname="UnityEngine.Rendering.Universal.Test.ConfigurationTest" runstate="Runnable" seed="806039466" result="Passed" start-time="2026-07-01 15:35:43Z" end-time="2026-07-01 15:35:43Z" duration="0.000040" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />

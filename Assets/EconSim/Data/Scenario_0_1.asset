@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d140b95d79247eb9ae1be9489a3bc9b, type: 3}
+  m_Name: Scenario_0_1
+  m_EditorClassIdentifier: 
+  ScenarioId: econ_sim_0_1
+  DisplayName: EconSim 0.1
+  Settings:
+    agentsCount: 100
+    representativeAgentsCount: 10
+    ticksPerDay: 144
+    minutesPerTick: 10
+    startingFood: 5
+    startingWood: 0
+    startingMoney: 25
+  Resources:
+  - {fileID: 11400000, guid: e4996aca9cd84238b2771ac52dce2009, type: 2}
+  - {fileID: 11400000, guid: 167a972cff774fe2aea2a51f8eb3a568, type: 2}
+  - {fileID: 11400000, guid: 0d94fbab0f1d4d799542f768c60973c9, type: 2}
+  BuildingDefinitions:
+  - {fileID: 11400000, guid: 9ae64bd722e64b4594cb2a35453c960a, type: 2}
+  - {fileID: 11400000, guid: 9367df9b175749cb9ef47cc19e78aece, type: 2}
+  - {fileID: 11400000, guid: 5baf47e146fb4ae8972b5e75fb067505, type: 2}
+  Buildings:
+  - Id: 1
+    Definition: {fileID: 11400000, guid: 9ae64bd722e64b4594cb2a35453c960a, type: 2}
+    Name: Common House
+    GridX: 0
+    GridY: 0
+  - Id: 2
+    Definition: {fileID: 11400000, guid: 9367df9b175749cb9ef47cc19e78aece, type: 2}
+    Name: Village Farm
+    GridX: 4
+    GridY: 0
+  - Id: 3
+    Definition: {fileID: 11400000, guid: 5baf47e146fb4ae8972b5e75fb067505, type: 2}
+    Name: Village Market
+    GridX: 2
+    GridY: 2
+  MarketBuildingId: 3
+  DefaultHomeBuildingId: 1
+  DefaultWorkplaceBuildingId: 2

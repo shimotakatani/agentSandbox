@@ -1,19 +1,59 @@
+using System;
+using UnityEngine;
+
 namespace EconSim.Simulation
 {
+    [Serializable]
     public sealed class SimulationSettings
     {
-        public int AgentsCount { get; set; } = 100;
+        [SerializeField] private int agentsCount = 100;
+        [SerializeField] private int representativeAgentsCount = 10;
+        [SerializeField] private int ticksPerDay = 144;
+        [SerializeField] private int minutesPerTick = 10;
+        [SerializeField] private int startingFood = 5;
+        [SerializeField] private int startingWood;
+        [SerializeField] private int startingMoney = 25;
 
-        public int RepresentativeAgentsCount { get; set; } = 10;
+        public int AgentsCount
+        {
+            get => agentsCount;
+            set => agentsCount = value;
+        }
 
-        public int TicksPerDay { get; set; } = 144;
+        public int RepresentativeAgentsCount
+        {
+            get => representativeAgentsCount;
+            set => representativeAgentsCount = value;
+        }
 
-        public int MinutesPerTick { get; set; } = 10;
+        public int TicksPerDay
+        {
+            get => ticksPerDay;
+            set => ticksPerDay = value;
+        }
 
-        public int StartingFood { get; set; } = 5;
+        public int MinutesPerTick
+        {
+            get => minutesPerTick;
+            set => minutesPerTick = value;
+        }
 
-        public int StartingWood { get; set; } = 0;
+        public int StartingFood
+        {
+            get => startingFood;
+            set => startingFood = value;
+        }
 
-        public int StartingMoney { get; set; } = 25;
+        public int StartingWood
+        {
+            get => startingWood;
+            set => startingWood = value;
+        }
+
+        public int StartingMoney
+        {
+            get => startingMoney;
+            set => startingMoney = value;
+        }
     }
 }

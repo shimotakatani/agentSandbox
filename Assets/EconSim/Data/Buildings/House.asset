@@ -19,4 +19,4 @@ MonoBehaviour:
   IsWorkplace: 0
   IsMarket: 0
   Icon: {fileID: 0}
-  Prefab: {fileID: 0}
+  Prefab: {fileID: 7107072744999938369, guid: cd67cf39c00344085898c07ff47cef32, type: 3}

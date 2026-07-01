@@ -1,7 +1,10 @@
 {
     "name": "EconSim.Runtime",
     "rootNamespace": "EconSim",
-    "references": [],
+    "references": [
+        "Unity.TextMeshPro",
+        "Unity.ugui"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,

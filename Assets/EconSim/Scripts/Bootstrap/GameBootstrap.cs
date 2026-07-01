@@ -30,6 +30,9 @@ namespace EconSim.Bootstrap
             buildingViewSpawner.Initialize(World, sceneRefs, mapView);
             agentRepresentativeSpawner.Initialize(World, sceneRefs.Scenario, sceneRefs, mapView);
             simulationTicker.Initialize(World, sceneRefs.Scenario.Settings);
+            sceneRefs.MarketTableView.Initialize(World);
+            sceneRefs.SimulationStatusView.Initialize(World, sceneRefs.Scenario.Settings);
+            sceneRefs.SimulationControlsView.Initialize(simulationTicker);
         }
 
         private void ValidateReferences()
@@ -62,6 +65,21 @@ namespace EconSim.Bootstrap
             if (simulationTicker == null)
             {
                 throw new InvalidOperationException("SimulationTicker is not assigned.");
+            }
+
+            if (sceneRefs.MarketTableView == null)
+            {
+                throw new InvalidOperationException("MarketTableView is not assigned.");
+            }
+
+            if (sceneRefs.SimulationStatusView == null)
+            {
+                throw new InvalidOperationException("SimulationStatusView is not assigned.");
+            }
+
+            if (sceneRefs.SimulationControlsView == null)
+            {
+                throw new InvalidOperationException("SimulationControlsView is not assigned.");
             }
         }
     }

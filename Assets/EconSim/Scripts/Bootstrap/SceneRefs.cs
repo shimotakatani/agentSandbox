@@ -1,5 +1,6 @@
 using EconSim.Authoring;
 using EconSim.Presentation;
+using EconSim.Presentation.UI;
 using UnityEngine;
 
 namespace EconSim.Bootstrap
@@ -12,6 +13,10 @@ namespace EconSim.Bootstrap
         public Transform AgentsRoot;
         public Camera MainCamera;
         public Light SunLight;
+        public Canvas MainCanvas;
+        public MarketTableView MarketTableView;
+        public SimulationStatusView SimulationStatusView;
+        public SimulationControlsView SimulationControlsView;
         public BuildingView HousePrefab;
         public BuildingView FarmPrefab;
         public BuildingView MarketPrefab;

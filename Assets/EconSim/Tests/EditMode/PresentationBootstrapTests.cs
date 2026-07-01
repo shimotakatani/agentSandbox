@@ -68,12 +68,78 @@ namespace EconSim.Tests
             Assert.NotNull(sceneRefs.AgentsRoot);
             Assert.NotNull(sceneRefs.MainCamera);
             Assert.NotNull(sceneRefs.SunLight);
+            Assert.NotNull(sceneRefs.MainCanvas);
+            Assert.NotNull(sceneRefs.MarketTableView);
+            Assert.NotNull(sceneRefs.SimulationStatusView);
+            Assert.NotNull(sceneRefs.SimulationControlsView);
             Assert.NotNull(sceneRefs.HousePrefab);
             Assert.NotNull(sceneRefs.FarmPrefab);
             Assert.NotNull(sceneRefs.MarketPrefab);
             Assert.NotNull(sceneRefs.AgentRepresentativePrefab);
             Assert.NotNull(ground);
             Assert.NotNull(ground.GetComponent<MapView>());
+
+            var eventSystem = GameObject.Find("EventSystem");
+            Assert.NotNull(eventSystem);
+            AssertHasComponent(eventSystem, "UnityEngine.InputSystem.UI.InputSystemUIInputModule");
+            AssertDoesNotHaveComponent(eventSystem, "UnityEngine.EventSystems.StandaloneInputModule");
+        }
+
+        [Test]
+        public void EconSimUiPrefabs_HaveTextMeshProFonts()
+        {
+            Assert.NotNull(AssetDatabase.LoadAssetAtPath<Object>("Assets/EconSim/Resources/TMP Settings.asset"));
+            AssertTextMeshProFontsAssigned("Assets/EconSim/Prefabs/UI/MarketTableRow_Prefab.prefab");
+            AssertTextMeshProFontsAssigned("Assets/EconSim/Prefabs/UI/MarketTable_Prefab.prefab");
+            AssertTextMeshProFontsAssigned("Assets/EconSim/Prefabs/UI/SimulationStatus_Prefab.prefab");
+            AssertTextMeshProFontsAssigned("Assets/EconSim/Prefabs/UI/SimulationControls_Prefab.prefab");
+        }
+
+        private static void AssertHasComponent(GameObject gameObject, string componentTypeName)
+        {
+            foreach (var component in gameObject.GetComponents<MonoBehaviour>())
+            {
+                if (component != null && component.GetType().FullName == componentTypeName)
+                {
+                    return;
+                }
+            }
+
+            Assert.Fail($"{gameObject.name} does not have {componentTypeName}.");
+        }
+
+        private static void AssertDoesNotHaveComponent(GameObject gameObject, string componentTypeName)
+        {
+            foreach (var component in gameObject.GetComponents<MonoBehaviour>())
+            {
+                Assert.AreNotEqual(componentTypeName, component.GetType().FullName);
+            }
+        }
+
+        private static void AssertTextMeshProFontsAssigned(string prefabPath)
+        {
+            var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
+            Assert.NotNull(prefab);
+
+            var textCount = 0;
+            foreach (var component in prefab.GetComponentsInChildren<MonoBehaviour>(true))
+            {
+                if (component == null || component.GetType().FullName != "TMPro.TextMeshProUGUI")
+                {
+                    continue;
+                }
+
+                textCount++;
+                var fontProperty = component.GetType().GetProperty("font");
+                var font = fontProperty?.GetValue(component);
+                Assert.NotNull(font, $"{prefabPath} has TextMeshProUGUI without font asset.");
+
+                var rectTransform = component.GetComponent<RectTransform>();
+                Assert.Greater(rectTransform.rect.width, 0f, $"{prefabPath} has TextMeshProUGUI with zero width.");
+                Assert.Greater(rectTransform.rect.height, 0f, $"{prefabPath} has TextMeshProUGUI with zero height.");
+            }
+
+            Assert.Greater(textCount, 0, $"{prefabPath} should contain TextMeshProUGUI components.");
         }
     }
 }
